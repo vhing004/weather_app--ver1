@@ -1,0 +1,153 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: cursive;
+  transition: 0.25s;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 1)),
+    url(../image/summer.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.hide {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.weather {
+  max-width: 400px;
+  width: 100%;
+  padding: 30px 20px;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../image/summer.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow: 0 0 100px #000000;
+  &_search {
+    width: 100%;
+    padding: 10px 20px;
+    outline: 0;
+    border: 0;
+    background-color: rgba(255, 255, 255, 0.3);
+    font-size: 18px;
+    border-radius: 15px 0 15px 0;
+    box-shadow: 0 4px 4px rbg(0, 0, 0, 0.2);
+    &:focus {
+      border-radius: 0 15px 0 15px;
+    }
+  }
+
+  &_content {
+    color: #fff;
+    text-align: center;
+    margin: 40px 0;
+  }
+  &_capital {
+    text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
+  }
+  &_time {
+    margin: 15px 0 20px 0;
+    font-size: 15px;
+  }
+  &_temp {
+    font-size: 65px;
+    text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
+    background-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.5);
+    width: 60%;
+    margin: 0 auto;
+    border-radius: 15px;
+  }
+  &_cloud {
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5);
+    margin: 30px 0;
+  }
+  &_more {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    &-item {
+      display: flex;
+      align-self: center;
+      flex-direction: column;
+      gap: 8px;
+      & svg {
+        width: 25px;
+        margin: 0 auto;
+      }
+    }
+  }
+}
+
+.summer {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 1)),
+    url(../image/summer.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.summer .weather {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../image/summer.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.winter {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 1)),
+    url(../image/winter.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.winter .weather {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../image/winter.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.autumn {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 1)),
+    url(../image/autumn.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.autumn .weather {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../image/autumn.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.spring {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 1)),
+    url(../image/spring.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.spring .weather {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../image/spring.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
